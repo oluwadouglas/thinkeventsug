@@ -1,0 +1,68 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Terms & Conditions - Think Events | Uganda's Premier Event Management Firm{% endblock %}
+
+{% block content %}
+<!-- banner section start-->
+    <section class="banner-section inner-banner position-relative pt-12 pt-md-12 pt-xl-20">
+        <div class="container position-relative cus-z1 py-20 py-md-20 py-xl-20">
+            <div class="row">
+                <div class="col-xxl-12 cus-z1 text-center">
+                    <div class="section-area">
+                        <h2 class="fs-two mb-3 mb-md-5">Terms Conditions</h2>
+                    </div>
+                    <div class="breadcrumb-area">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb second position-relative m-0 d-center flex-wrap gap-2 gap-md-5">
+                                <li class="breadcrumb-item d-center fs-seven"><a href="{% url 'home' %}" class="fw-normal">Home</a></li>
+                                <li class="breadcrumb-item d-center fs-seven"><a href="javascript:void(0)" class="fw-normal">Pages</a></li>
+                                <li class="breadcrumb-item d-center fs-seven p6-color active" aria-current="page"><span class="p6-color">Terms Conditions</span></li>
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- banner section end -->
+
+    <!-- Privacy Content In start -->
+    <section class="privacy-content s1-bg-color">
+        <div class="overlay pt-120 pb-120">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10 d-grid gap-6 gap-md-10">
+                        <div class="d-grid gap-3 gap-md-4">
+                            <h4 class="n17-color fs-three">Terms of Service for Think Events Uganda</h4>
+                            <p>These Terms and Conditions govern your use of Think Events Uganda's services and website. By engaging our event management services, you agree to be bound by these terms under the laws of the Republic of Uganda.</p>
+                            <ul class="d-grid gap-2 gap-md-3">
+                                <li>— All services are subject to Ugandan law and jurisdiction</li>
+                                <li>— Payment terms are in Uganda Shillings (UGX) unless otherwise agreed</li>
+                                <li>— Event planning requires minimum 30-day advance booking</li>
+                                <li>— Cancellation policies apply as per Uganda Consumer Protection Act</li>
+                            </ul>
+                            <p>Think Events Uganda operates under the regulatory framework of Uganda's Ministry of Trade, Industry and Cooperatives. All contracts are governed by Ugandan commercial law, and any disputes shall be resolved through the Uganda Commercial Court system or arbitration as mutually agreed.</p>
+                        </div>
+                        <div class="d-grid gap-3 gap-md-4">
+                            <h4 class="n17-color fs-three">Service Agreements and Liability</h4>
+                            <p>Think Events Uganda provides comprehensive event management services with clear terms of engagement. Our liability is limited as per Uganda's Contract Act, and we maintain professional indemnity insurance as required by Ugandan business regulations.</p>
+                            <ul class="d-grid gap-2 gap-md-3">
+                                <li>Service contracts include detailed scope of work and deliverables</li>
+                                <li>Force majeure clauses apply for circumstances beyond our control</li>
+                                <li>Client responsibilities and vendor coordination terms are clearly defined</li>
+                                <li>Insurance coverage details are provided for all major events</li>
+                                <li>Refund and modification policies align with Uganda Consumer Protection guidelines</li>
+                            </ul>
+                        </div>
+                        <div class="d-grid gap-3 gap-md-4">
+                            <h4 class="n17-color fs-three">Intellectual Property and Confidentiality</h4>
+                            <p>All event concepts, designs, and proprietary materials created by Think Events Uganda remain our intellectual property unless otherwise agreed in writing. Client information is treated as confidential under Uganda's Data Protection and Privacy Act, 2019. We respect traditional cultural elements and ensure appropriate permissions for cultural events and ceremonies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>    
+    <!-- Privacy Content In end -->
+{% endblock %}

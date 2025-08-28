@@ -1,0 +1,123 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Sign Up - Think Events | Uganda's Premier Event Management Firm{% endblock %}
+
+{% block content %}
+<!-- banner section start-->
+    <section class="banner-section inner-banner position-relative pt-12 pt-md-12 pt-xl-20">
+        <div class="container position-relative cus-z1 py-20 py-md-20 py-xl-20">
+            <div class="row">
+                <div class="col-xxl-12 cus-z1 text-center">
+                    <div class="section-area">
+                        <h2 class="fs-two mb-3 mb-md-5">Sign Up</h2>
+                    </div>
+                    <div class="breadcrumb-area">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb second position-relative m-0 d-center flex-wrap gap-2 gap-md-5">
+                                <li class="breadcrumb-item d-center fs-seven"><a href="{% url 'home' %}" class="fw-normal">Home</a></li>
+                                <li class="breadcrumb-item d-center fs-seven"><a href="javascript:void(0)" class="fw-normal">Pages</a></li>
+                                <li class="breadcrumb-item d-center fs-seven p6-color active" aria-current="page"><span class="p6-color">Sign Up</span></li>
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- banner section end -->
+
+    <!-- Authentication start -->
+    <section class="authentication pt-120 pb-120 s1-bg-color">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-6">
+                    <div class="n1-bg-color cus-border border b-second px-2 px-sm-6 px-lg-8 px-xl-15 py-6 py-lg-8 py-xl-15 rounded-3">
+                        <div class="logo-area text-center">
+                            <a href="{% url 'home' %}" class="nav-brand d-center d-inline-flex s1-bg-color py-3 py-md-4 px-4 px-md-6 rounded-pill">
+                                <img src="{% static "images/logo.png" %}" class="d-block" alt="logo">
+                            </a>
+                        </div>
+                        <form action="#" class="row gy-3 gy-md-5 my-5 my-md-8">
+                            <div class="col-md-12">
+                                <div class="single-box d-grid gap-1">
+                                    <label class="n2-color fs-seven text-capitalize">name <span class="p2-color">*</span></label>
+                                    <div id="name-enter" class="input-area second focus-four transition rounded-1 s1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                        <span class="d-center fs-five n3-color">
+                                            <i class="ph ph-smiley"></i>
+                                        </span>
+                                        <input type="text" placeholder="Enter Name" class="w-100 n2-color">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-12">
+                                <div class="single-box d-grid gap-1">
+                                    <label class="n2-color fs-seven text-capitalize">email <span class="p2-color">*</span></label>
+                                    <div id="email-enter" class="input-area second focus-four transition rounded-1 s1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                        <span class="d-center fs-five n3-color">
+                                            <i class="ph ph-envelope-simple"></i>
+                                        </span>
+                                        <input type="email" placeholder="Your email address" class="w-100 n2-color">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-12">
+                                <div class="single-box d-grid gap-1">
+                                    <label class="n2-color fs-seven text-capitalize">password <span class="p2-color">*</span></label>
+                                    <div id="password-enter" class="input-area second focus-four transition rounded-1 s1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                        <span class="d-center fs-five n3-color">
+                                            <i class="ph ph-lock"></i>
+                                        </span>
+                                        <input type="password" placeholder="Your Password" class="w-100 n2-color">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-12">
+                                <div class="btn-area">
+                                    <button class="box-style box-second first-alt cus-border border b-second w-100 d-center d-inline-flex gap-0">
+                                        <span class="fs-six py-3 px-4 px-md-7">Login</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                        <div class="additional-info text-center">
+                            <p class="s3-color fw-mid">Already have an account? <a href="{% url 'sign_in' %}" class="p1-color fw-bold">Login</a></p>
+                            <span class="s3-color d-center mt-3 mt-md-4 mb-5 mb-md-8">Or Sign Up with</span>
+                            <ul class="d-center gap-2 gap-md-3 social-area">
+                                <li>
+                                    <a href="https://www.facebook.com/" aria-label="Facebook" class="d-center n2-bg-color rounded-circle transition">
+                                        <span class="d-center fs-seven n1-color">
+                                            <i class="fab fa-facebook-f"></i>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://twitter.com/" aria-label="Twitter" class="d-center n2-bg-color rounded-circle transition">
+                                        <span class="d-center fs-seven n1-color">
+                                            <i class="fab fa-twitter"></i>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.instagram.com/" aria-label="Instagram" class="d-center n2-bg-color rounded-circle transition">
+                                        <span class="d-center fs-seven n1-color">
+                                            <i class="fab fa-instagram"></i>
+                                        </span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.dribbble.com/" aria-label="dribbble" class="d-center n2-bg-color rounded-circle transition">
+                                        <span class="d-center fs-seven n1-color">
+                                            <i class="fa-brands fa-dribbble"></i>
+                                        </span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Authentication end -->
+{% endblock %}

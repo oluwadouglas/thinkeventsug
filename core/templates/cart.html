@@ -1,0 +1,185 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Shopping Cart - Think Events | Uganda's Premier Event Management Firm{% endblock %}
+
+{% block content %}
+<!-- banner section start-->
+    <section class="banner-section inner-banner position-relative pt-12 pt-md-12 pt-xl-20">
+        <div class="container position-relative cus-z1 py-20 py-md-20 py-xl-20">
+            <div class="row">
+                <div class="col-xxl-12 cus-z1 text-center">
+                    <div class="section-area">
+                        <h2 class="fs-two mb-3 mb-md-5">Cart</h2>
+                    </div>
+                    <div class="breadcrumb-area">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb second position-relative m-0 d-center flex-wrap gap-2 gap-md-5">
+                                <li class="breadcrumb-item d-center fs-seven"><a href="{% url 'home' %}" class="fw-normal">Home</a></li>
+                                <li class="breadcrumb-item d-center fs-seven"><a href="javascript:void(0)" class="fw-normal">Pages</a></li>
+                                <li class="breadcrumb-item d-center fs-seven p6-color active" aria-current="page"><span class="p6-color">Cart</span></li>
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- banner section end -->
+
+    <!-- Your Cart start -->
+    <section class="cart-section s1-bg-color pt-120 pb-120">
+        <div class="container">
+            <div class="product-status d-center flex-wrap gap-6 gap-md-8 gap-xl-20 pb-120">
+                <div class="d-center gap-3 gap-md-4">
+                    <span class="fs-six fw-semibold rounded-circle d-center box-area box-three p6-bg-color n1-color">1</span>
+                    <span class="n2-color fw-semibold">Shopping Cart</span>
+                </div>
+                <span class="fs-five d-center">
+                    <i class="ph ph-arrow-right"></i>
+                </span>
+                <div class="d-center gap-3 gap-md-4">
+                    <span class="fs-six fw-semibold rounded-circle d-center box-area box-three n2-bg-color n1-color">2</span>
+                    <span class="n2-color fw-semibold">Payment & Delivery Options</span>
+                </div>
+                <span class="fs-five d-center">
+                    <i class="ph ph-arrow-right"></i>
+                </span>
+                <div class="d-center gap-3 gap-md-4">
+                    <span class="fs-six fw-semibold rounded-circle d-center box-area box-three n2-bg-color n1-color">3</span>
+                    <span class="n2-color fw-semibold">Order Received</span>
+                </div>
+            </div>
+            <div class="row justify-content-end align-items-center gy-7 gy-md-15">
+                <div class="col-xl-12">
+                    <div class="table-responsive">
+                        <table class="table m-0">
+                            <thead>
+                                <tr class="text-center p6-bg-color">
+                                    <th scope="col" class="py-4 px-10">Remove</th>
+                                    <th scope="col" class="py-4 px-10">Thumbnail</th>
+                                    <th scope="col" class="py-4 px-6">Product Title</th>
+                                    <th scope="col" class="py-4 px-6">Price</th>
+                                    <th scope="col" class="py-4 px-6">Quantity</th>
+                                    <th scope="col" class="py-4 px-2">Subtotal</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="cus-border border-top b-third">
+                                    <th scope="row" class="bg-transparent">
+                                        <span class="close-btn d-center fs-four n2-color text-center">
+                                            <i class="ph ph-trash"></i>
+                                        </span>
+                                    </th>
+                                    <td class="bg-transparent">
+                                        <div class="d-center text-center gap-2">
+                                            <div class="product-area d-center">
+                                                <img src="{% static "images/shop-img-4.webp" %}" alt="image">
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="bg-transparent">
+                                        <div class="d-flex flex-column text-center gap-1">
+                                            <span class="fs-seven n2-color fw-semibold text-nowrap">Classic Mini Skirt</span>
+                                        </div>
+                                    </td>
+                                    <td class="bg-transparent">
+                                        <div class="d-flex flex-column text-center gap-1">
+                                            <span class="fs-seven n2-color fw-semibold text-nowrap">$150.00</span>
+                                        </div>
+                                    </td>
+                                    <td class="bg-transparent">
+                                        <div class="quantity-area">
+                                            <div class="d-center">
+                                                <div class="qtySelector cus-border border b-second py-1 d-inline-flex align-items-center">
+                                                    <i class="fas fa-minus d-center qty-btn rounded-0 decreaseQty"></i>
+                                                    <input type="text" aria-label="quantity value" class="qtyValue fs-six text-center p2-color p-0 m-0" value="01">
+                                                    <i class="fas fa-plus d-center qty-btn rounded-0 increaseQty"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="bg-transparent">
+                                        <div class="d-flex flex-column text-center gap-1">
+                                            <span class="fs-seven n2-color fw-semibold text-nowrap">$150.00</span>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="row gy-3 n1-bg-color px-2 px-md-5 py-3 py-md-4 m-0 justify-content-between">
+                        <div class="col-lg-7 col-xl-6">
+                            <form action="#" class="rounded d-flex align-items-center justify-content-between">
+                                <div class="single-input d-flex flex-columna flex-sm-row gap-2 w-100">
+                                    <div class="input-area second focus-four transition rounded-1 n1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                        <input type="text" placeholder="Coupon Code" class="w-100 n2-color">
+                                    </div>
+                                    <div class="btn-area">
+                                        <button class="box-style box-second first-alt d-center gap-2 py-2 py-md-3 px-3 px-md-6 px-xl-7">
+                                            <span class="fs-seven text-nowrap">Apply Coupon</span>
+                                        </button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="col-lg-3 col-xl-2">
+                            <div class="btn-item">
+                                <button class="box-style box-second first-alt d-center gap-2 py-2 py-md-3 px-3 px-md-6 px-xl-7">
+                                    <span class="fs-seven">Update Cart</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-8 col-xl-90 col-xl-6">
+                    <h4 class="n2-color mb-4 mb-md-6">Cart Totals</h4>
+                    <ul class="n1-bg-color">
+                        <li class="d-center cus-border border b-second w-100 justify-content-between">
+                            <span class="fs-eight fw-medium w-100 p-4 p-md-6 fw-bolder s2-color">Subtotal</span>
+                            <span class="fs-eight cus-border border-start b-second fw-medium w-100 p-4 p-md-6 fw-bolder s2-color">$150.00</span>
+                        </li>
+                        <li class="d-center cus-border border b-second w-100 justify-content-between">
+                            <span class="fs-eight fw-medium w-100 h-100 p-4 p-md-6 fw-bolder s2-color">Shipping</span>
+                            <div class="d-grid gap-2 cus-border border-start b-second w-100 p-4 p-md-6">
+                                <span class="fs-eight fw-medium fw-bolder s2-color">Flat rate Shipping to NY</span>
+                                <button class="p6-color change-address text-decoration-underline text-start">Change Address</button>
+                                <form action="#" class="rounded update-address">
+                                    <div class="single-input d-flex flex-column gap-2 w-100">
+                                        <div class="input-area second focus-four cus-border border-0 border-bottom b-second transition rounded-1 n1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                            <input type="text" placeholder="Phone" class="w-100 n2-color">
+                                        </div>
+                                        <div class="input-area second focus-four cus-border border-0 border-bottom b-second transition rounded-1 n1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                            <input type="text" placeholder="New Work" class="w-100 n2-color">
+                                        </div>
+                                        <div class="input-area second focus-four cus-border border-0 border-bottom b-second transition rounded-1 n1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                            <input type="text" placeholder="City" class="w-100 n2-color">
+                                        </div>
+                                        <div class="input-area second focus-four cus-border border-0 border-bottom b-second transition rounded-1 n1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                            <input type="text" placeholder="Postcode/ ZIP" class="w-100 n2-color">
+                                        </div>
+                                        <div class="btn-area">
+                                            <button class="box-style box-second first-alt d-center gap-2 py-2 py-md-3 px-3 px-md-5">
+                                                <span class="fs-eight text-nowrap">Update Cart</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </li>
+                        <li class="d-center cus-border border b-second w-100 justify-content-between">
+                            <span class="fs-eight fw-medium w-100 p-4 p-md-6 fw-bolder s2-color">Total</span>
+                            <span class="fs-eight cus-border border-start b-second fw-medium w-100 p-4 p-md-6 fw-bolder s2-color">$150.00</span>
+                        </li>
+                    </ul>
+                    <div class="btn-area mt-4 mt-md-6">
+                        <button class="box-style box-second first-alt d-center w-100 gap-2 py-2 py-md-3 px-3 px-md-6 px-xl-7">
+                            <span class="fs-seven cus-border border b-second">Proceed to Checkout</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Your Cart end -->
+{% endblock %}

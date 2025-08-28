@@ -1,0 +1,236 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Checkout - Think Events | Uganda's Premier Event Management Firm{% endblock %}
+
+{% block content %}
+<!-- banner section start-->
+    <section class="banner-section inner-banner position-relative pt-12 pt-md-12 pt-xl-20">
+        <div class="container position-relative cus-z1 py-20 py-md-20 py-xl-20">
+            <div class="row">
+                <div class="col-xxl-12 cus-z1 text-center">
+                    <div class="section-area">
+                        <h2 class="fs-two mb-3 mb-md-5">Checkout</h2>
+                    </div>
+                    <div class="breadcrumb-area">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb second position-relative m-0 d-center flex-wrap gap-2 gap-md-5">
+                                <li class="breadcrumb-item d-center fs-seven"><a href="{% url 'home' %}" class="fw-normal">Home</a></li>
+                                <li class="breadcrumb-item d-center fs-seven"><a href="javascript:void(0)" class="fw-normal">Pages</a></li>
+                                <li class="breadcrumb-item d-center fs-seven p6-color active" aria-current="page"><span class="p6-color">Checkout</span></li>
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- banner section end -->
+
+    <!-- Your Cart start -->
+    <section class="cart-section s1-bg-color pt-120 pb-120">
+        <div class="container">
+            <div class="product-status d-center flex-wrap gap-6 gap-md-8 gap-xl-20 pb-120">
+                <div class="d-center gap-3 gap-md-4">
+                    <span class="fs-six fw-semibold rounded-circle d-center box-area box-three p6-bg-color n1-color">1</span>
+                    <span class="n2-color fw-semibold">Shopping Cart</span>
+                </div>
+                <span class="fs-five d-center">
+                    <i class="ph ph-arrow-right"></i>
+                </span>
+                <div class="d-center gap-3 gap-md-4">
+                    <span class="fs-six fw-semibold rounded-circle d-center box-area box-three p6-bg-color n1-color">2</span>
+                    <span class="n2-color fw-semibold">Payment & Delivery Options</span>
+                </div>
+                <span class="fs-five d-center">
+                    <i class="ph ph-arrow-right"></i>
+                </span>
+                <div class="d-center gap-3 gap-md-4">
+                    <span class="fs-six fw-semibold rounded-circle d-center box-area box-three n2-bg-color n1-color">3</span>
+                    <span class="n2-color fw-semibold">Order Received</span>
+                </div>
+            </div>
+            <div class="row gy-6 gy-lg-0">
+                <div class="col-lg-7 col-xl-8 d-grid gap-4 gap-md-6">
+                    <div class="have-coupon d-flex gap-2 n1-bg-color p-3 p-md-4">
+                        <span class="fs-five d-center">
+                            <i class="ph ph-info"></i>
+                        </span>
+                        <p class="fs-seven fw-normal">Have a coupon? <a href="{% url 'contact' %}" class="p6-color text-decoration-underline">Click here to enter your code</a></p>
+                    </div>
+                    <div class="apply-coupon d-flex flex-column gap-3 gap-md-4 cus-border border b-second p-3 p-md-4 p-lg-8">
+                        <p class="fs-seven fw-normal">If you have a coupon code, please apply it below.</p>
+                        <form action="#" class="rounded d-flex align-items-center justify-content-between">
+                            <div class="single-input d-flex gap-3 gap-md-4 w-100">
+                                <div class="input-area second focus-four transition cus-border border b-second px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                    <input type="text" placeholder="Coupon Code" class="w-100 n2-color">
+                                </div>
+                                <div class="btn-area">
+                                    <button class="box-style box-second first-alt d-center gap-2 py-2 py-md-3 px-3 px-md-6 px-xl-7">
+                                        <span class="fs-seven text-nowrap">Apply Coupon</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="billing-details mt-4">
+                        <h5>Billing Details</h5>
+                        <div class="form-area d-grid gap-3 gap-md-4 mt-6 mt-md-10">
+                            <form class="row gy-4 gy-md-6" action="#">
+                                <div class="col-md-6">
+                                    <div class="single-box d-grid gap-1">
+                                        <label class="n2-color fs-eight text-capitalize">first name <span class="p2-color">*</span></label>
+                                        <div id="fname-enter" class="input-area second focus-four n1-bg-color transition rounded-1 px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                            <input type="text" placeholder="Enter First Name" class="w-100 n2-color">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="single-box d-grid gap-1">
+                                        <label class="n2-color fs-eight text-capitalize">last name <span class="p2-color">*</span></label>
+                                        <div id="lname-enter" class="input-area second focus-four n1-bg-color transition rounded-1 px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                            <input type="text" placeholder="Enter Last Name" class="w-100 n2-color">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="single-box d-grid gap-1">
+                                        <label class="n2-color fs-eight text-capitalize">Company Name (Optional)</label>
+                                        <div id="country" class="input-area second focus-four n1-bg-color transition rounded-1 px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                            <input type="email" placeholder="Company Name ..." class="w-100 n2-color">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="single-box d-grid gap-1">
+                                        <label class="n2-color fs-eight text-capitalize">Country / Region <span class="p2-color">*</span></label>
+                                        <div class="input-area second focus-four n1-bg-color transition rounded-1">
+                                            <div class="single-select third w-100 position-relative px-3 px-md-4 py-2 py-md-3">
+                                                <select class="select-two w-100">
+                                                    <option value="0">Select Option</option>
+                                                    <option value="1">Option 1</option>
+                                                    <option value="2">Option 2</option>
+                                                    <option value="3">Option 3</option>
+                                                    <option value="4">Option 4</option>
+                                                    <option value="5">Option 5</option>
+                                                    <option value="6">Option 6</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="single-box d-grid gap-1">
+                                        <label class="n2-color fs-eight text-capitalize">Street address <span class="p2-color">*</span></label>
+                                        <div class="input-area second focus-four n1-bg-color transition rounded-1 s1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                            <input type="email" placeholder="House number and street name" class="w-100 n2-color">
+                                        </div>
+                                        <div class="input-area second focus-four n1-bg-color transition rounded-1 s1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                            <input type="email" placeholder="Apartment, suit, unit, unit, etc, (optional)" class="w-100 n2-color">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="single-box d-grid gap-1">
+                                        <label class="n2-color fs-eight text-capitalize">Town / City <span class="p2-color">*</span></label>
+                                        <div class="input-area second focus-four n1-bg-color transition rounded-1 s1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                            <input type="text" placeholder="United Status (US)" class="w-100 n2-color">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="single-box d-grid gap-1">
+                                        <label class="n2-color fs-eight text-capitalize">state <span class="p2-color">*</span></label>
+                                        <div class="input-area second focus-four n1-bg-color transition rounded-1 s1-bg-color">
+                                            <div class="single-select third w-100 position-relative px-3 px-md-4 py-2 py-md-3">
+                                                <select class="select-two w-100">
+                                                    <option value="0">Select Option</option>
+                                                    <option value="1">Option 1</option>
+                                                    <option value="2">Option 2</option>
+                                                    <option value="3">Option 3</option>
+                                                    <option value="4">Option 4</option>
+                                                    <option value="5">Option 5</option>
+                                                    <option value="6">Option 6</option>
+                                                </select>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="single-box d-grid gap-1">
+                                        <label class="n2-color fs-eight text-capitalize">zip-code <span class="p2-color">*</span></label>
+                                        <div id="zip-code" class="input-area second focus-four n1-bg-color transition rounded-1 s1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                            <input type="text" placeholder="zip-code" class="w-100 n2-color">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="single-box d-grid gap-1">
+                                        <label class="n2-color fs-eight text-capitalize">phone <span class="p2-color">*</span></label>
+                                        <div id="phone" class="input-area second focus-four n1-bg-color transition rounded-1 s1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                            <input type="text" placeholder="phone" class="w-100 n2-color">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="single-box d-grid gap-1">
+                                        <label class="n2-color fs-eight text-capitalize">Email Address <span class="p2-color">*</span></label>
+                                        <div id="email-address" class="input-area second focus-four n1-bg-color transition rounded-1 s1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                            <input type="text" placeholder="email-address" class="w-100 n2-color">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-12">
+                                    <div class="single-box d-grid gap-1">
+                                        <label class="n2-color fs-eight text-capitalize">Order notes (optional)</label>
+                                        <div class="input-area second focus-four n1-bg-color transition rounded-1 s1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                            <textarea rows="5" placeholder="Notes about your order, e.g. special notes for delivery" class="w-100 n2-color"></textarea>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-7 col-lg-5 col-xl-4 d-flex flex-column gap-4 gap-md-6">
+                    <div class="single-area n1-bg-color p-4 p-md-6">
+                        <h5 class="mb-4 mb-md-6">Your Order</h5>
+                        <ul class="s1-bg-color">
+                            <li class="d-center cus-border border-bottom b-second justify-content-between py-2 py-md-3 px-3 px-md-6">
+                                <span>Classic Mini Skirt</span>
+                                <span>$150.00</span>
+                            </li>
+                            <li class="d-center cus-border border-bottom b-second justify-content-between py-2 py-md-3 px-3 px-md-6">
+                                <span>Subtotal</span>
+                                <span>$150.00</span>
+                            </li>
+                            <li class="d-center cus-border border-bottom b-second justify-content-between py-2 py-md-3 px-3 px-md-6">
+                                <span>Shipping</span>
+                                <span>Flat rate</span>
+                            </li>
+                            <li class="d-center cus-border border-bottom b-second justify-content-between py-2 py-md-3 px-3 px-md-6">
+                                <span>Total</span>
+                                <span>$150.00</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="single-area n1-bg-color p-4 p-md-6">
+                        <div class="info-area d-flex align-items-start s1-bg-color p-4 p-md-6 gap-2 flex-wrap flex-md-nowrap">
+                            <span class="d-center fs-six n2-color">
+                                <i class="fab fa-instagram"></i>
+                            </span>
+                            <p>Sorry, it seems that there are no available payment methods for your state. Please contact us if you require assistance or wish to make alternate arrangements.</p>
+                        </div>
+                        <p class="py-4 py-md-6">Sorry, it seems that there are no available payment methods for your state. Please contact us if you require assistance or wish to make alternate arrangements.</p>
+                        <div class="btn-area">
+                            <button class="box-style box-second first-alt d-center gap-2 py-2 py-md-3 px-3 px-md-6 px-xl-7 w-100">
+                                <span class="fs-seven text-nowrap">Place Order</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Your Cart end -->
+{% endblock %}

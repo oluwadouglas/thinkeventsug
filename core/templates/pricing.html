@@ -1,0 +1,331 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Pricing - Think Events | Uganda's Premier Event Management Firm{% endblock %}
+
+{% block content %}
+<!-- banner section start-->
+    <section class="banner-section inner-banner position-relative pt-12 pt-md-12 pt-xl-20">
+        <div class="container position-relative cus-z1 py-20 py-md-20 py-xl-20">
+            <div class="row">
+                <div class="col-xxl-12 cus-z1 text-center">
+                    <div class="section-area">
+                        <h2 class="fs-two mb-3 mb-md-5">Pricing</h2>
+                    </div>
+                    <div class="breadcrumb-area">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb second position-relative m-0 d-center flex-wrap gap-2 gap-md-5">
+                                <li class="breadcrumb-item d-center fs-seven"><a href="{% url 'home' %}" class="fw-normal">Home</a></li>
+                                <li class="breadcrumb-item d-center fs-seven"><a href="javascript:void(0)" class="fw-normal">Pages</a></li>
+                                <li class="breadcrumb-item d-center fs-seven p6-color active" aria-current="page"><span class="p6-color">Pricing</span></li>
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- banner section end -->
+
+    <!-- Packages start -->
+    <section class="packages-section s1-bg-color position-relative pt-120 pb-120">
+        <div class="container">
+            <div class="row cus-row z-1 position-relative gy-5 gy-xl-7 justify-content-center justify-content-sm-start">
+                <div class="col-8 col-sm-6 col-lg-4">
+                    <div class="single-item p-3 p-md-6 p-lg-8 d-grid gap-4 gap-xl-6 n1-bg-color">
+                        <div class="d-center justify-content-between align-items-start">
+                            <div class="price-area d-grid gap-4 gap-md-6">
+                                <h6 class="fs-eight fw-semibold s1-bg-color py-2 px-3 px-md-4 n2-color">Essential Package</h6>
+                                <span class="d-center justify-content-start">
+                                    <span class="fs-two fw-bold n2-color">UGX 1.8M</span>
+                                    <span class="fs-eight n3-color mt-5">/Event</span>
+                                </span>
+                            </div>
+                            <div class="box-area">
+                                <img src="{% static "images/icon/packages-icon-4.webp" %}" alt="image">
+                            </div>
+                        </div>
+                        <div class="features-area my-4 my-xl-6">
+                            <ul class="d-grid gap-3 gap-xl-4">
+                                <li class="d-center justify-content-start gap-2">
+                                    <span class="d-center fs-six box-area box-seven rounded-circle n1-color p6-bg-color">
+                                        <i class="ph ph-check"></i>
+                                    </span>
+                                    <span class="n3-color">Basic event coordination</span>
+                                </li>
+                                <li class="d-center justify-content-start gap-2">
+                                    <span class="d-center fs-six box-area box-seven rounded-circle n1-color p6-bg-color">
+                                        <i class="ph ph-check"></i>
+                                    </span>
+                                    <span class="n3-color">Venue sourcing assistance</span>
+                                </li>
+                                <li class="d-center justify-content-start gap-2">
+                                    <span class="d-center fs-six box-area box-seven rounded-circle n1-color p6-bg-color">
+                                        <i class="ph ph-check"></i>
+                                    </span>
+                                    <span class="n3-color">Basic vendor coordination</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="btn-area d-center justify-content-end">
+                            <a href="{% url 'contact' %}" class="box-style box-second first-alt alt-three w-100 d-center gap-2 py-2 py-md-3 px-3 px-md-6">
+                                <span class="fs-seven">Buy Now</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-8 col-sm-6 col-lg-4">
+                    <div class="single-item p-3 p-md-6 p-lg-8 d-grid gap-4 gap-xl-6 n1-bg-color">
+                        <div class="d-center justify-content-between align-items-start">
+                            <div class="price-area d-grid gap-4 gap-md-6">
+                                <h6 class="fs-eight fw-semibold s1-bg-color py-2 px-3 px-md-4 n2-color">Premium Package</h6>
+                                <span class="d-center justify-content-start">
+                                    <span class="fs-two fw-bold n2-color">UGX 3.5M</span>
+                                    <span class="fs-eight n3-color mt-5">/Event</span>
+                                </span>
+                            </div>
+                            <div class="box-area">
+                                <img src="{% static "images/icon/packages-icon-13.webp" %}" alt="image">
+                            </div>
+                        </div>
+                        <div class="features-area my-4 my-xl-6">
+                            <ul class="d-grid gap-3 gap-xl-4">
+                                <li class="d-center justify-content-start gap-2">
+                                    <span class="d-center fs-six box-area box-seven rounded-circle n1-color p6-bg-color">
+                                        <i class="ph ph-check"></i>
+                                    </span>
+                                    <span class="n3-color">Full event planning & coordination</span>
+                                </li>
+                                <li class="d-center justify-content-start gap-2">
+                                    <span class="d-center fs-six box-area box-seven rounded-circle n1-color p6-bg-color">
+                                        <i class="ph ph-check"></i>
+                                    </span>
+                                    <span class="n3-color">Professional vendor management</span>
+                                </li>
+                                <li class="d-center justify-content-start gap-2">
+                                    <span class="d-center fs-six box-area box-seven rounded-circle n1-color p6-bg-color">
+                                        <i class="ph ph-check"></i>
+                                    </span>
+                                    <span class="n3-color">On-site event coordination</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="btn-area d-center justify-content-end">
+                            <a href="{% url 'contact' %}" class="box-style box-second first-alt w-100 d-center gap-2 py-2 py-md-3 px-3 px-md-6 px-xl-9">
+                                <span class="fs-seven">Get Tickets</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-8 col-sm-6 col-lg-4">
+                    <div class="single-item p-3 p-md-6 p-lg-8 d-grid gap-4 gap-xl-6 n1-bg-color">
+                        <div class="d-center justify-content-between align-items-start">
+                            <div class="price-area d-grid gap-4 gap-md-6">
+                                <h6 class="fs-eight fw-semibold s1-bg-color py-2 px-3 px-md-4 n2-color">Luxury Package</h6>
+                                <span class="d-center justify-content-start">
+                                    <span class="fs-two fw-bold n2-color">UGX 6M</span>
+                                    <span class="fs-eight n3-color mt-5">/Event</span>
+                                </span>
+                            </div>
+                            <div class="box-area">
+                                <img src="{% static "images/icon/packages-icon-6.webp" %}" alt="image">
+                            </div>
+                        </div>
+                        <div class="features-area my-4 my-xl-6">
+                            <ul class="d-grid gap-3 gap-xl-4">
+                                <li class="d-center justify-content-start gap-2">
+                                    <span class="d-center fs-six box-area box-seven rounded-circle n1-color p6-bg-color">
+                                        <i class="ph ph-check"></i>
+                                    </span>
+                                    <span class="n3-color">Complete event management service</span>
+                                </li>
+                                <li class="d-center justify-content-start gap-2">
+                                    <span class="d-center fs-six box-area box-seven rounded-circle n1-color p6-bg-color">
+                                        <i class="ph ph-check"></i>
+                                    </span>
+                                    <span class="n3-color">Premium venue selection</span>
+                                </li>
+                                <li class="d-center justify-content-start gap-2">
+                                    <span class="d-center fs-six box-area box-seven rounded-circle n1-color p6-bg-color">
+                                        <i class="ph ph-check"></i>
+                                    </span>
+                                    <span class="n3-color">Dedicated event manager</span>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="btn-area d-center justify-content-end">
+                            <a href="{% url 'contact' %}" class="box-style box-second first-alt alt-three w-100 d-center gap-2 py-2 py-md-3 px-3 px-md-6">
+                                <span class="fs-seven">Get Started</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Packages end -->
+
+    <!-- Sponsor Section start -->
+    <section class="sponsor-section pt-120 pb-120">
+        <div class="container position-relative">
+            <div class="row justify-content-start header-area position-absolute top-0 start-0 w-100">
+                <div class="col-lg-9 col-xxl-5">
+                    <div class="section-area mb-6 mb-md-10 d-grid gap-3 gap-md-4 reveal-single reveal-text text-one">
+                        <span class="p6-color fw-semibold">SPONSOR</span>
+                        <h2 class="fs-two">Our Trusted Uganda Partners.</h2>
+                        <p class="n3-color">Meet the leading Ugandan businesses and organizations that trust Think Events for their most important occasions. Their partnership drives our excellence</p>
+                    </div>
+                </div>
+            </div>
+            <div class="bottom-area mb-7 mb-md-12 d-center justify-content-start justify-content-xxl-end gap-3 gap-md-4">
+                <a href="{% url 'contact' %}" class="box-style box-second first-alt d-center gap-2 py-2 py-md-3 px-3 px-md-6">
+                    <span class="fs-seven">Become Sponsor</span>
+                </a>
+                <a href="{% url 'contact' %}" class="box-style box-second second-alt cus-border border b-fourth d-center gap-2 py-2 py-md-3 px-3 px-md-6">
+                    <span class="fs-seven">Buy Ticket</span>
+                </a>
+            </div>
+            <div class="row-two d-center flex-wrap">
+                <div class="box-area box-twelve d-center cus-border border b-second opacity-0">
+                    <img src="{% static "images/brand-logo-1.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second opacity-0">
+                    <img src="{% static "images/brand-logo-1.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second opacity-0">
+                    <img src="{% static "images/brand-logo-1.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second opacity-0">
+                    <img src="{% static "images/brand-logo-1.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-1.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-2.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-3.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+            </div>
+            <div class="row-two d-center flex-wrap">
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-4.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-5.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second opacity-0">
+                    <img src="{% static "images/brand-logo-1.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-6.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-7.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-8.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second counter-wrapper position-relative">
+                    <img src="{% static "images/brand-logo-1.webp" %}" alt="icon" class="p-2 p-lg-8">
+                    <div class="abs-area counter-area fourth position-absolute d-center flex-column p6-bg-color end-0 top-0 h-100 w-100">
+                        <div class="counters d-flex align-items-center">
+                            <span class="odometer display-two fw-bold n1-color" data-odometer-final="20">0</span>
+                            <span class="symbol display-two fw-bold n1-color">+</span>
+                        </div>
+                        <span class="symbol fs-six fw-semibold n1-color">Sponsor</span>
+                    </div>
+                </div>
+            </div>
+            <div class="row-two d-center flex-wrap">
+                <div class="box-area box-twelve d-center cus-border border b-second opacity-0">
+                    <img src="{% static "images/brand-logo-1.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-9.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second opacity-0">
+                    <img src="{% static "images/brand-logo-1.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-10.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second opacity-0">
+                    <img src="{% static "images/brand-logo-1.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-11.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-12.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+            </div>
+            <div class="row-two d-center flex-wrap">
+                <div class="box-area box-twelve d-center cus-border border b-second opacity-0">
+                    <img src="{% static "images/brand-logo-1.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second opacity-0">
+                    <img src="{% static "images/brand-logo-1.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-13.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second opacity-0">
+                    <img src="{% static "images/brand-logo-1.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-14.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second opacity-0">
+                    <img src="{% static "images/brand-logo-1.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+                <div class="box-area box-twelve d-center cus-border border b-second">
+                    <img src="{% static "images/brand-logo-15.webp" %}" alt="icon" class="p-2 p-lg-8">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Sponsor Section end -->
+
+    <!-- Marque Section start -->
+    <section class="marquee-section s1-bg-color pt-120 pb-120">
+        <div class="swiper carousel-infinity">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide d-center mx-4 mx-md-7">
+                    <div class="item-area d-center gap-8 gap-md-15 reveal-single reveal-text text-three">
+                        <span class="img-area">
+                            <img src="{% static "images/icon/marque-icon-1.webp" %}" class="max-un" alt="icon">
+                        </span>
+                        <span class="n2-color display-one text-uppercase text-nowrap">Keynote Speakers</span>
+                    </div>
+                </div>
+                <div class="swiper-slide d-center mx-4 mx-md-7">
+                    <div class="item-area d-center gap-8 gap-md-15 reveal-single reveal-text text-three">
+                        <span class="img-area">
+                            <img src="{% static "images/icon/marque-icon-2.webp" %}" class="max-un" alt="icon">
+                        </span>
+                        <span class="n2-color display-one text-uppercase text-nowrap">Unique Experiences</span>
+                    </div>
+                </div>
+                <div class="swiper-slide d-center mx-4 mx-md-7">
+                    <div class="item-area d-center gap-8 gap-md-15 reveal-single reveal-text text-three">
+                        <span class="img-area">
+                            <img src="{% static "images/icon/marque-icon-3.webp" %}" class="max-un" alt="icon">
+                        </span>
+                        <span class="n2-color display-one text-uppercase text-nowrap">Networking Opportunities</span>
+                    </div>
+                </div>
+                <div class="swiper-slide d-center mx-4 mx-md-7">
+                    <div class="item-area d-center gap-8 gap-md-15 reveal-single reveal-text text-three">
+                        <span class="img-area">
+                            <img src="{% static "images/icon/marque-icon-4.webp" %}" class="max-un" alt="icon">
+                        </span>
+                        <span class="n2-color display-one text-uppercase text-nowrap">Global Reach</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Marque Section end -->
+{% endblock %}

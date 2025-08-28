@@ -1,0 +1,372 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Blog - Think Events | Uganda's Premier Event Management Firm{% endblock %}
+
+{% block content %}
+<!-- banner section start-->
+    <section class="banner-section inner-banner position-relative pt-12 pt-md-12 pt-xl-20">
+        <div class="container position-relative cus-z1 py-20 py-md-20 py-xl-20">
+            <div class="row">
+                <div class="col-xxl-12 cus-z1 text-center">
+                    <div class="section-area">
+                        <h2 class="fs-two mb-3 mb-md-5">Uganda Events Blog</h2>
+                    </div>
+                    <div class="breadcrumb-area">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb second position-relative m-0 d-center flex-wrap gap-2 gap-md-5">
+                                <li class="breadcrumb-item d-center fs-seven"><a href="{% url 'home' %}" class="fw-normal">Home</a></li>
+                                <li class="breadcrumb-item d-center fs-seven"><a href="javascript:void(0)" class="fw-normal">Pages</a></li>
+                                <li class="breadcrumb-item d-center fs-seven p6-color active" aria-current="page"><span class="p6-color">Uganda Events Blog</span></li>
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- banner section end -->
+
+    <!-- Section Sidebar start-->
+    <section class="section-sidebar blog-section s1-bg-color position-relative pt-120 pb-120">
+        <div class="container sidebar-toggler position-relative">
+            <div class="row">
+                <div class="col-xl-8 col-xxl-8 cus-z1 mt-10 mt-xl-0 d-grid gap-4 gap-md-6">
+                    <div class="single-area d-grid gap-4 gap-md-7 n1-bg-color p-4 p-md-6 p-lg-8">
+                        <div class="d-center justify-content-start flex-wrap flex-md-nowrap gap-4 gap-md-8 gap-lg-12">
+                            <div class="s1-bg-color box-area box-fourteen rounded-2 d-center flex-column p-2 p-md-3">
+                                <h2 class="fw-bold fs-three p6-color">16</h2>
+                                <span class="n3-color">September</span>
+                            </div>
+                            <div class="d-center gap-3 gap-md-4">
+                                <span class="position-relative d-center d-none d-md-flex border-line"><span class="opacity-0 px-4 px-md-5 px-lg-7">title</span></span>
+                                <div class="text-area d-grid gap-2">
+                                    <a href="{% url 'blog_single_sidebar' %}"><h5 class="n2-color">Uganda's Growing Corporate Events Industry: Key Trends</h5></a>
+                                    <p class="n3-color">By Think Events Team, In Business</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="thumb-area position-relative">
+                            <img class="w-100" src="{% static "images/blog-img-20.webp" %}" alt="Image">
+                        </div>
+                        <div class="paragraph-area">
+                            <p class="fs-six n3-color">Discover how Uganda's corporate events landscape is evolving with new trends in venue selection, technology integration, and cultural celebrations. From Kampala's modern conference centers to traditional ceremony venues, explore what's shaping Uganda's event industry.</p>
+                        </div>
+                        <div class="btn-area d-flex">
+                            <a href="{% url 'blog_single' %}" class="box-style box-second first-alt d-center gap-2 py-2 py-md-3 px-3 px-md-6 px-xl-9">
+                                <span class="fs-seven">READ MORE</span>
+                                <span class="d-center fs-five">
+                                    <i class="ph ph-arrow-right"></i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="single-area d-grid gap-4 gap-md-7 n1-bg-color p-4 p-md-6 p-lg-8">
+                        <div class="d-center justify-content-start flex-wrap flex-md-nowrap gap-4 gap-md-8 gap-lg-12">
+                            <div class="s1-bg-color box-area box-fourteen rounded-2 d-center flex-column p-2 p-md-3">
+                                <h2 class="fw-bold fs-three p6-color">25</h2>
+                                <span class="n3-color">January</span>
+                            </div>
+                            <div class="d-center gap-3 gap-md-4">
+                                <span class="position-relative d-center d-none d-md-flex border-line"><span class="opacity-0 px-4 px-md-5 px-lg-7">title</span></span>
+                                <div class="text-area d-grid gap-2">
+                                    <a href="{% url 'blog_single_sidebar' %}"><h5 class="n2-color">Planning Traditional Ugandan Weddings: A Complete Guide</h5></a>
+                                    <p class="n3-color">By Think Events Team, In Weddings</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="thumb-area position-relative">
+                            <img class="w-100" src="{% static "images/blog-img-21.webp" %}" alt="Digital Marketing Trends">
+                        </div>
+                        <div class="paragraph-area">
+                            <p class="fs-six n3-color">Learn how to blend traditional Ugandan wedding customs with modern event planning. From the Kwanjula ceremony to reception celebrations, discover how to honor cultural traditions while creating unforgettable experiences for couples and their families.</p>
+                        </div>
+                        <div class="btn-area d-flex">
+                            <a href="{% url 'blog_single' %}" class="box-style box-second first-alt d-center gap-2 py-2 py-md-3 px-3 px-md-6 px-xl-9">
+                                <span class="fs-seven">READ MORE</span>
+                                <span class="d-center fs-five">
+                                    <i class="ph ph-arrow-right"></i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="single-area d-grid gap-4 gap-md-7 n1-bg-color p-4 p-md-6 p-lg-8">
+                        <div class="d-center justify-content-start flex-wrap flex-md-nowrap gap-4 gap-md-8 gap-lg-12">
+                            <div class="s1-bg-color box-area box-fourteen rounded-2 d-center flex-column p-2 p-md-3">
+                                <h2 class="fw-bold fs-three p6-color">01</h2>
+                                <span class="n3-color">February</span>
+                            </div>
+                            <div class="d-center gap-3 gap-md-4">
+                                <span class="position-relative d-center d-none d-md-flex border-line"><span class="opacity-0 px-4 px-md-5 px-lg-7">title</span></span>
+                                <div class="text-area d-grid gap-2">
+                                    <a href="{% url 'blog_single_sidebar' %}"><h5 class="n2-color">Best Venues for Corporate Events in Kampala</h5></a>
+                                    <p class="n3-color">By Think Events Team, In Venues</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="thumb-area position-relative">
+                            <img class="w-100" src="{% static "images/blog-img-22.webp" %}" alt="AI in Healthcare">
+                        </div>
+                        <div class="paragraph-area">
+                            <p class="fs-six n3-color">Explore Kampala's premier corporate event venues, from luxury hotels like Serena and Sheraton to modern conference centers. Discover which locations offer the best facilities, catering, and ambiance for your business gatherings.</p>
+                        </div>
+                        <div class="btn-area d-flex">
+                            <a href="{% url 'blog_single' %}" class="box-style box-second first-alt d-center gap-2 py-2 py-md-3 px-3 px-md-6 px-xl-9">
+                                <span class="fs-seven">READ MORE</span>
+                                <span class="d-center fs-five">
+                                    <i class="ph ph-arrow-right"></i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="single-area d-grid gap-4 gap-md-7 n1-bg-color p-4 p-md-6 p-lg-8">
+                        <div class="d-center justify-content-start flex-wrap flex-md-nowrap gap-4 gap-md-8 gap-lg-12">
+                            <div class="s1-bg-color box-area box-fourteen rounded-2 d-center flex-column p-2 p-md-3">
+                                <h2 class="fw-bold fs-three p6-color">10</h2>
+                                <span class="n3-color">March</span>
+                            </div>
+                            <div class="d-center gap-3 gap-md-4">
+                                <span class="position-relative d-center d-none d-md-flex border-line"><span class="opacity-0 px-4 px-md-5 px-lg-7">title</span></span>
+                                <div class="text-area d-grid gap-2">
+                                    <a href="{% url 'blog_single_sidebar' %}"><h5 class="n2-color">Cultural Celebrations: Honoring Uganda's Rich Heritage</h5></a>
+                                    <p class="n3-color">By Think Events Team, In Culture</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="thumb-area position-relative">
+                            <img class="w-100" src="{% static "images/blog-img-23.webp" %}" alt="Blockchain Future">
+                        </div>
+                        <div class="paragraph-area">
+                            <p class="fs-six n3-color">Learn how to incorporate Uganda's diverse cultural traditions into modern celebrations. From Buganda kingdom ceremonies to contemporary festivals, discover ways to honor heritage while creating memorable experiences.</p>
+                        </div>
+                        <div class="btn-area d-flex">
+                            <a href="{% url 'blog_single' %}" class="box-style box-second first-alt d-center gap-2 py-2 py-md-3 px-3 px-md-6 px-xl-9">
+                                <span class="fs-seven">READ MORE</span>
+                                <span class="d-center fs-five">
+                                    <i class="ph ph-arrow-right"></i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="single-area d-grid gap-4 gap-md-7 n1-bg-color p-4 p-md-6 p-lg-8">
+                        <div class="d-center justify-content-start flex-wrap flex-md-nowrap gap-4 gap-md-8 gap-lg-12">
+                            <div class="s1-bg-color box-area box-fourteen rounded-2 d-center flex-column p-2 p-md-3">
+                                <h2 class="fw-bold fs-three p6-color">15</h2>
+                                <span class="n3-color">April</span>
+                            </div>
+                            <div class="d-center gap-3 gap-md-4">
+                                <span class="position-relative d-center d-none d-md-flex border-line"><span class="opacity-0 px-4 px-md-5 px-lg-7">title</span></span>
+                                <div class="text-area d-grid gap-2">
+                                    <a href="{% url 'blog_single_sidebar' %}"><h5 class="n2-color">Event Catering: Showcasing Ugandan Cuisine</h5></a>
+                                    <p class="n3-color">By Think Events Team, In Catering</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="thumb-area position-relative">
+                            <img class="w-100" src="{% static "images/blog-img-24.webp" %}" alt="Sustainable Energy">
+                        </div>
+                        <div class="paragraph-area">
+                            <p class="fs-six n3-color">Discover how to create exceptional dining experiences featuring authentic Ugandan dishes. From traditional favorites like matoke and posho to modern fusion cuisine, learn about catering options that celebrate local flavors.</p>
+                        </div>
+                        <div class="btn-area d-flex">
+                            <a href="{% url 'blog_single' %}" class="box-style box-second first-alt d-center gap-2 py-2 py-md-3 px-3 px-md-6 px-xl-9">
+                                <span class="fs-seven">READ MORE</span>
+                                <span class="d-center fs-five">
+                                    <i class="ph ph-arrow-right"></i>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-xl-4 col-xxl-4">
+                    <div class="sidebar-common cus-overflow cus-scrollbar sidebar-head secondary-sidebar">
+                        <div class="d-center justify-content-end mx-3 mx-xl-0">
+                            <div class="d-block d-xl-none me-4">
+                                <button class="button toggler-btn mb-4 mb-lg-0 d-flex align-items-center gap-2">
+                                    <span>Sidebar Toggler</span>
+                                    <span class="d-center fs-five n17-color">
+                                        <i class="ph ph-faders-horizontal"></i>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="cus-scrollbar side-wrapper bg-transparent rounded-4">
+                            <div class="sidebar-wrapper n1-bg-color pb-12 pb-lg-0 d-flex flex-column gap-6">
+                                <div class="sidebar-area">
+                                    <div class="d-grid n1-bg-color gap-5 gap-md-7 gap-lg-9 py-5 py-md-8 position-relative">
+                                        <div class="item-wrapper px-4 px-md-6">
+                                            <button class="d-block d-xl-none">
+                                                <span class="toggler-btn fs-five d-center d-flex d-xl-none position-absolute end-0 top-0 m-6">
+                                                    <i class="ph ph-x"></i>
+                                                </span>
+                                            </button>
+                                            <h6 class="n2-color mb-3 mb-md-5">Search</h6>
+                                            <form class="row" action="#">
+                                                <div class="col-md-12">
+                                                    <div class="single-box d-grid gap-1">
+                                                        <div id="name-enter" class="input-area second focus-four transition rounded-1 s1-bg-color px-3 px-md-4 py-2 py-md-3 d-center gap-2">
+                                                            <span class="d-center fs-five n3-color">
+                                                                <i class="ph ph-magnifying-glass"></i>
+                                                            </span>
+                                                            <input type="text" placeholder="Search for products..." class="w-100 n2-color">
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </form>
+                                        </div>
+                                        <div class="item-wrapper px-4 px-md-6">
+                                            <h6 class="n2-color mb-3 mb-md-5">Categories</h6>
+                                            <ul class="d-flex flex-column gap-2 gap-md-3 ul-dots">
+                                                <li class="single-list transition position-relative d-center justify-content-start ms-4 ps-4">
+                                                    <a href="javascript:void(0)" class="d-grid">
+                                                        <span class="text-capitalize n3-color">Conference (3)</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list transition position-relative d-center justify-content-start ms-4 ps-4">
+                                                    <a href="javascript:void(0)" class="d-grid">
+                                                        <span class="text-capitalize n3-color">Gaming (5)</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list transition position-relative d-center justify-content-start ms-4 ps-4">
+                                                    <a href="javascript:void(0)" class="d-grid">
+                                                        <span class="text-capitalize n3-color">Fashion (4)</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list transition position-relative d-center justify-content-start ms-4 ps-4">
+                                                    <a href="javascript:void(0)" class="d-grid">
+                                                        <span class="text-capitalize n3-color">Business Forum</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list transition position-relative d-center justify-content-start ms-4 ps-4">
+                                                    <a href="javascript:void(0)" class="d-grid">
+                                                        <span class="text-capitalize n3-color">Food Festival</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list transition position-relative d-center justify-content-start ms-4 ps-4">
+                                                    <a href="javascript:void(0)" class="d-grid">
+                                                        <span class="text-capitalize n3-color">Art Event</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list transition position-relative d-center justify-content-start ms-4 ps-4">
+                                                    <a href="javascript:void(0)" class="d-grid">
+                                                        <span class="text-capitalize n3-color">Online Ticket (3)</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list transition position-relative d-center justify-content-start ms-4 ps-4">
+                                                    <a href="javascript:void(0)" class="d-grid">
+                                                        <span class="text-capitalize n3-color">Concert</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list transition position-relative d-center justify-content-start ms-4 ps-4">
+                                                    <a href="javascript:void(0)" class="d-grid">
+                                                        <span class="text-capitalize n3-color">Education Conference</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list transition position-relative d-center justify-content-start ms-4 ps-4">
+                                                    <a href="javascript:void(0)" class="d-grid">
+                                                        <span class="text-capitalize n3-color">News</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list transition position-relative d-center justify-content-start ms-4 ps-4">
+                                                    <a href="javascript:void(0)" class="d-grid">
+                                                        <span class="text-capitalize n3-color">Music conference</span>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="item-wrapper px-4 px-md-6">
+                                            <h6 class="n2-color mb-3 mb-md-5">Business Forum</h6>
+                                            <ul class="d-flex flex-column gap-3 gap-md-5">
+                                                <li class="content-area d-center justify-content-start gap-3 gap-md-4">
+                                                    <span class="d-center fs-five s1-bg-color box-area box-six n1-bg-color rounded-circle">
+                                                        <img src="{% static "images/blog-img-27.webp" %}" alt="img">
+                                                    </span>
+                                                    <div class="d-grid gap-1 gap-md-2">
+                                                        <span class="n3-color fs-nine">Oct 17, 2025</span>
+                                                        <h6 class="n2-color fw-semibold fs-eight">Join Us at the 2025 Tax Strategies Conference</h6>
+                                                    </div>
+                                                </li>
+                                                <li class="content-area d-center justify-content-start gap-3 gap-md-4">
+                                                    <span class="d-center fs-five s1-bg-color box-area box-six n1-bg-color rounded-circle">
+                                                        <img src="{% static "images/blog-img-26.webp" %}" alt="img">
+                                                    </span>
+                                                    <div class="d-grid gap-1 gap-md-2">
+                                                        <span class="n3-color fs-nine">Oct 25, 2025</span>
+                                                        <h6 class="n2-color fw-semibold fs-eight">Insights from the Upcoming Conference</h6>
+                                                    </div>
+                                                </li>
+                                                <li class="content-area d-center justify-content-start gap-3 gap-md-4">
+                                                    <span class="d-center fs-five s1-bg-color box-area box-six n1-bg-color rounded-circle">
+                                                        <img src="{% static "images/blog-img-25.webp" %}" alt="img">
+                                                    </span>
+                                                    <div class="d-grid gap-1 gap-md-2">
+                                                        <span class="n3-color fs-nine">Oct 28, 2025</span>
+                                                        <h6 class="n2-color fw-semibold fs-eight">Key Takeaways from the Latest Financial Conference</h6>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="item-wrapper px-4 px-md-6">
+                                            <h6 class="n2-color mb-3 mb-md-5">Tags</h6>
+                                            <ul class="d-flex gap-2 gap-md-3 flex-wrap">
+                                                <li class="single-list position-relative d-center justify-content-start">
+                                                    <a href="javascript:void(0)" class="box-style box-second first-alt alt-three d-center gap-2 py-2 py-md-2 px-3 px-md-4">
+                                                        <span class="text-capitalize n3-color">Brand</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list position-relative d-center justify-content-start">
+                                                    <a href="javascript:void(0)" class="box-style box-second first-alt alt-three d-center gap-2 py-2 py-md-2 px-3 px-md-4">
+                                                        <span class="text-capitalize n3-color">Clothing</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list position-relative d-center justify-content-start">
+                                                    <a href="javascript:void(0)" class="box-style box-second first-alt alt-three d-center gap-2 py-2 py-md-2 px-3 px-md-4">
+                                                        <span class="text-capitalize n3-color">Item</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list position-relative d-center justify-content-start">
+                                                    <a href="javascript:void(0)" class="box-style box-second first-alt alt-three d-center gap-2 py-2 py-md-2 px-3 px-md-4">
+                                                        <span class="text-capitalize n3-color">Cloths</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list position-relative d-center justify-content-start">
+                                                    <a href="javascript:void(0)" class="box-style box-second first-alt alt-three d-center gap-2 py-2 py-md-2 px-3 px-md-4">
+                                                        <span class="text-capitalize n3-color">Shirt</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list position-relative d-center justify-content-start">
+                                                    <a href="javascript:void(0)" class="box-style box-second first-alt alt-three d-center gap-2 py-2 py-md-2 px-3 px-md-4">
+                                                        <span class="text-capitalize n3-color">Shoes</span>
+                                                    </a>
+                                                </li>
+                                                <li class="single-list position-relative d-center justify-content-start">
+                                                    <a href="javascript:void(0)" class="box-style box-second first-alt alt-three d-center gap-2 py-2 py-md-2 px-3 px-md-4">
+                                                        <span class="text-capitalize n3-color">Store</span>
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                        <div class="item-wrapper brand-area px-4 px-md-6">
+                                            <div class="single-item position-relative d-center">
+                                                <img src="{% static "images/blog-img-28.webp" %}" class="w-100" alt="Image">
+                                                <a href="{% url 'home' %}" class="position-absolute w-100 d-center gap-2 z-2">
+                                                    <span class="d-center">
+                                                        <img src="{% static "images/fav-9.png" %}" alt="fav">
+                                                    </span>
+                                                    <span class="d-center">
+                                                        <img src="{% static "images/logo-text-2.png" %}" class="logo" alt="logo">
+                                                    </span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Section Sidebar end -->
+{% endblock %}

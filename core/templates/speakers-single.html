@@ -1,0 +1,140 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Speaker Details - Think Events | Uganda's Premier Event Management Firm{% endblock %}
+
+{% block content %}
+<!-- banner section start-->
+    <section class="banner-section inner-banner position-relative pt-12 pt-md-12 pt-xl-20">
+        <div class="container position-relative cus-z1 py-20 py-md-20 py-xl-20">
+            <div class="row">
+                <div class="col-xxl-12 cus-z1 text-center">
+                    <div class="section-area">
+                        <h2 class="fs-two mb-3 mb-md-5">Sophie Turner</h2>
+                    </div>
+                    <div class="breadcrumb-area">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb second position-relative m-0 d-center flex-wrap gap-2 gap-md-5">
+                                <li class="breadcrumb-item d-center fs-seven"><a href="{% url 'home' %}" class="fw-normal">Home</a></li>
+                                <li class="breadcrumb-item d-center fs-seven"><a href="javascript:void(0)" class="fw-normal">Pages</a></li>
+                                <li class="breadcrumb-item d-center fs-seven p6-color active" aria-current="page"><span class="p6-color">Sophie Turner</span></li>
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- banner section end -->
+
+    <!-- Team Single start -->
+    <section class="team-single s1-bg-color position-relative pt-120 pb-120">
+        <div class="container">
+            <div class="row gy-10 gy-md-0 justify-content-start align-items-center">
+                <div class="col-md-6 d-none d-lg-block order-1 order-lg-0">
+                    <div class="pe-none reveal-single reveal-overlay first-item alt-two d-rtl">
+                        <img src="{% static "images/team-img-10.webp" %}" class="max-un" alt="img">
+                    </div>
+                </div>
+                <div class="col-md-8 col-lg-6 d-center">
+                    <div class="content-wrapper ms-0 ms-lg-n20">
+                        <div class="main-content ms-0 ms-md-n20 p-4 p-md-20 position-relative z-1">
+                            <div class="section-area mb-6 mb-md-10 d-grid gap-3 gap-md-4 reveal-single reveal-text text-three">
+                                <span class="p6-color fw-semibold">Speaker</span>
+                                <h2 class="fs-two">Why Should Attend Our Event</h2>
+                                <p class="n3-color">Meet our esteemed speaker, Sophie Turner, a visionary leader with extensive expertise in [Field/Industry]. Renowned for groundbreaking insights and dynamic presentations, Sophie Turner inspires audiences to achieve excellence and embrace innovation. Don’t miss this transformative experience!"</p>
+                            </div>
+                            <ul class="content-area d-grid gap-3 gap-md-4">
+                                <li class="content-area d-center justify-content-start gap-3 gap-md-4">
+                                    <span class="d-center fs-four p6-color s1-bg-color box-area box-one rounded-circle">
+                                        <i class="ph ph-envelope-open"></i>
+                                    </span>
+                                    <div class="d-grid gap-1 gap-md-2">
+                                        <span class="n3-color"><a href="https://pixner.net/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="442d2a222b04213c25293428216a272b29">[email&#160;protected]</a></span>
+                                    </div>
+                                </li>
+                                <li class="content-area d-center justify-content-start gap-3 gap-md-4">
+                                    <span class="d-center fs-four p6-color s1-bg-color box-area box-one rounded-circle">
+                                        <i class="ph ph-phone-call"></i>
+                                    </span>
+                                    <div class="d-grid gap-1 gap-md-2">
+                                        <span class="n3-color">(888) 456 7890</span>
+                                    </div>
+                                </li>
+                                <li class="content-area d-center justify-content-start gap-3 gap-md-4">
+                                    <span class="d-center fs-four p6-color s1-bg-color box-area box-one rounded-circle">
+                                        <i class="ph ph-map-pin"></i>
+                                    </span>
+                                    <div class="d-grid gap-1 gap-md-2">
+                                        <span class="n3-color">410 sandtown, California 94001, USA</span>
+                                    </div>
+                                </li>
+                            </ul>
+                            <div class="btn-area d-flex mt-6 mt-md-10">
+                                <a href="{% url 'contact' %}" class="box-style box-second first-alt d-center gap-2 py-2 py-md-3 px-3 px-md-6 px-xl-9">
+                                    <span class="fs-seven">Get it Touch</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row gy-8 gy-lg-12 pt-120">
+                <div class="col-lg-12">
+                    <div class="d-grid gap-4 gap-md-5">
+                        <h2 class="fs-two">Personal experience</h2>
+                        <p class="n3-color">With years of firsthand experience, [Speaker Name] has navigated the highs and lows of [specific field or industry]. Their journey is a testament to resilience and innovation, transforming challenges into stepping stones. Drawing from personal milestones, [Speaker Name] brings authenticity and relatability, offering invaluable lessons to inspire and empower audiences. Whether sharing pivotal moments or key strategies, their narrative bridges the gap between ambition and achievement, encouraging others to pursue their goals with renewed vigor.</p>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <div class="row gy-8 gy-lg-0 align-items-center justify-content-between">
+                        <div class="col-lg-5">
+                            <div class="d-grid gap-4 gap-md-10">
+                                <div class="progress-area d-grid gap-2 gap-md-3">
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <span class="fw-normal n2-color">Web Design</span>
+                                        <span class="progress-value n2-color"></span>
+                                    </div>
+                                    <div class="progress p2-bg-color align-items-center">
+                                        <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                <div class="progress-area d-grid gap-2 gap-md-3">
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <span class="fw-normal n2-color">Mobile App Design</span>
+                                        <span class="progress-value n2-color"></span>
+                                    </div>
+                                    <div class="progress p2-bg-color align-items-center">
+                                        <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                                <div class="progress-area d-grid gap-2 gap-md-3">
+                                    <div class="d-flex align-items-center justify-content-between">
+                                        <span class="fw-normal n2-color">UI/UX Design</span>
+                                        <span class="progress-value n2-color"></span>
+                                    </div>
+                                    <div class="progress p2-bg-color align-items-center">
+                                        <div class="progress-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-6">
+                            <div class="d-grid gap-4 gap-md-5">
+                                <h3 class="fs-three">Why Chooses Our Team</h3>
+                                <p class="n3-color">Our team stands out for its unmatched expertise, dedication, and passion for excellence. With diverse skills and a commitment to collaboration, we ensure exceptional results for every project. Choosing our team means partnering with professionals who value innovation, integrity, and client success. Let us drive your goals forward with proven expertise and unwavering support.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-12">
+                    <div class="d-grid gap-4 gap-md-5">
+                        <h3 class="fs-three">Join Our Team</h3>
+                        <p class="n3-color">Join our dynamic team and be a part of a community dedicated to innovation, collaboration, and growth. We value creativity, passion, and a commitment to excellence. Explore exciting opportunities to make a difference and grow professionally while contributing to impactful projects. Together, </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Team Single end -->
+{% endblock %}

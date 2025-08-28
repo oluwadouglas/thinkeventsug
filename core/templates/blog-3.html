@@ -1,0 +1,155 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Blog Grid - Think Events | Uganda's Premier Event Management Firm{% endblock %}
+
+{% block content %}
+<!-- banner section start-->
+    <section class="banner-section inner-banner position-relative pt-12 pt-md-12 pt-xl-20">
+        <div class="container position-relative cus-z1 py-20 py-md-20 py-xl-20">
+            <div class="row">
+                <div class="col-xxl-12 cus-z1 text-center">
+                    <div class="section-area">
+                        <h2 class="fs-two mb-3 mb-md-5">Blog - Grid</h2>
+                    </div>
+                    <div class="breadcrumb-area">
+                        <nav aria-label="breadcrumb">
+                            <ol class="breadcrumb second position-relative m-0 d-center flex-wrap gap-2 gap-md-5">
+                                <li class="breadcrumb-item d-center fs-seven"><a href="{% url 'home' %}" class="fw-normal">Home</a></li>
+                                <li class="breadcrumb-item d-center fs-seven"><a href="javascript:void(0)" class="fw-normal">Pages</a></li>
+                                <li class="breadcrumb-item d-center fs-seven p6-color active" aria-current="page"><span class="p6-color">Blog - Grid</span></li>
+                            </ol>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- banner section end -->
+
+    <!-- Blog Section start -->
+    <section class="blog-section second s1-bg-color pt-120 pb-120">
+        <div class="container">
+            <div class="row cus-row gy-6 gy-lg-6 justify-content-center">
+                <div class="col-9 col-md-6 col-xl-4">
+                    <div class="single-item position-relative transition d-center">
+                        <div class="img-area w-100 position-relative d-center">
+                            <img src="{% static "images/blog-img-35.webp" %}" class="w-100 h-100" alt="blog">
+                            <div class="abs-area transition position-absolute z-1 bottom-0 p-6 p-md-8">
+                                <div class="d-grid gap-3 gap-md-4">
+                                    <p class="p2-color fs-eight fw-medium">17 AUGUST 2025</p>
+                                    <a href="blog-details.html"><h5 class="n1-color fw-semibold">Top 5 Trends Shaping the Industry in 2025</h5></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-9 col-md-6 col-xl-4">
+                    <div class="single-item position-relative transition d-center">
+                        <div class="img-area w-100 position-relative d-center">
+                            <img src="{% static "images/blog-img-36.webp" %}" class="w-100 h-100" alt="blog">
+                            <div class="abs-area transition position-absolute z-1 bottom-0 p-6 p-md-8">
+                                <div class="d-grid gap-3 gap-md-4">
+                                    <p class="p2-color fs-eight fw-medium">22 JANUARY 2025</p>
+                                    <a href="blog-details.html"><h5 class="n1-color fw-semibold">The Future of Marketing: What’s Next in 2025</h5></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-9 col-md-6 col-xl-4">
+                    <div class="single-item position-relative transition d-center">
+                        <div class="img-area w-100 position-relative d-center">
+                            <img src="{% static "images/blog-img-37.webp" %}" class="w-100 h-100" alt="blog">
+                            <div class="abs-area transition position-absolute z-1 bottom-0 p-6 p-md-8">
+                                <div class="d-grid gap-3 gap-md-4">
+                                    <p class="p2-color fs-eight fw-medium">30 JANUARY 2025</p>
+                                    <a href="blog-details.html"><h5 class="n1-color fw-semibold">How AI is Revolutionizing the Healthcare Industry</h5></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-9 col-md-6 col-xl-4">
+                    <div class="single-item position-relative transition d-center">
+                        <div class="img-area w-100 position-relative d-center">
+                            <img src="{% static "images/blog-img-38.webp" %}" class="w-100 h-100" alt="blog">
+                            <div class="abs-area transition position-absolute z-1 bottom-0 p-6 p-md-8">
+                                <div class="d-grid gap-3 gap-md-4">
+                                    <p class="p2-color fs-eight fw-medium">12 FEBRUARY 2025</p>
+                                    <a href="blog-details.html"><h5 class="n1-color fw-semibold">Exploring Sustainable Fashion: Trends for 2025</h5></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-9 col-md-6 col-xl-4">
+                    <div class="single-item position-relative transition d-center">
+                        <div class="img-area w-100 position-relative d-center">
+                            <img src="{% static "images/blog-img-39.webp" %}" class="w-100 h-100" alt="blog">
+                            <div class="abs-area transition position-absolute z-1 bottom-0 p-6 p-md-8">
+                                <div class="d-grid gap-3 gap-md-4">
+                                    <p class="p2-color fs-eight fw-medium">5 MARCH 2025</p>
+                                    <a href="blog-details.html"><h5 class="n1-color fw-semibold">The Impact of Virtual Reality on Modern Education</h5></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-9 col-md-6 col-xl-4">
+                    <div class="single-item position-relative transition d-center">
+                        <div class="img-area w-100 position-relative d-center">
+                            <img src="{% static "images/blog-img-40.webp" %}" class="w-100 h-100" alt="blog">
+                            <div class="abs-area transition position-absolute z-1 bottom-0 p-6 p-md-8">
+                                <div class="d-grid gap-3 gap-md-4">
+                                    <p class="p2-color fs-eight fw-medium">18 MARCH 2025</p>
+                                    <a href="blog-details.html"><h5 class="n1-color fw-semibold">The Role of Social Media in Building Brand Loyalty</h5></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-9 col-md-6 col-xl-4">
+                    <div class="single-item position-relative transition d-center">
+                        <div class="img-area w-100 position-relative d-center">
+                            <img src="{% static "images/blog-img-41.webp" %}" class="w-100 h-100" alt="blog">
+                            <div class="abs-area transition position-absolute z-1 bottom-0 p-6 p-md-8">
+                                <div class="d-grid gap-3 gap-md-4">
+                                    <p class="p2-color fs-eight fw-medium">28 MARCH 2025</p>
+                                    <a href="blog-details.html"><h5 class="n1-color fw-semibold">Exploring the Rise of Eco-Friendly Technology in 2025</h5></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-9 col-md-6 col-xl-4">
+                    <div class="single-item position-relative transition d-center">
+                        <div class="img-area w-100 position-relative d-center">
+                            <img src="{% static "images/blog-img-42.webp" %}" class="w-100 h-100" alt="blog">
+                            <div class="abs-area transition position-absolute z-1 bottom-0 p-6 p-md-8">
+                                <div class="d-grid gap-3 gap-md-4">
+                                    <p class="p2-color fs-eight fw-medium">10 APRIL 2025</p>
+                                    <a href="blog-details.html"><h5 class="n1-color fw-semibold">How Blockchain Technology is Shaping the Future of Finance</h5></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-9 col-md-6 col-xl-4">
+                    <div class="single-item position-relative transition d-center">
+                        <div class="img-area w-100 position-relative d-center">
+                            <img src="{% static "images/blog-img-43.webp" %}" class="w-100 h-100" alt="blog">
+                            <div class="abs-area transition position-absolute z-1 bottom-0 p-6 p-md-8">
+                                <div class="d-grid gap-3 gap-md-4">
+                                    <p class="p2-color fs-eight fw-medium">22 APRIL 2025</p>
+                                    <a href="blog-details.html"><h5 class="n1-color fw-semibold">The Evolution of E-Commerce: What’s Next for 2025</h5></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Blog Section end -->
+{% endblock %}
